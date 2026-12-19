@@ -1,0 +1,13 @@
+Hazy videos, each around 3 minutes
+long, were collected in the month of December. In contrast, clean videos were recorded during the month of May. The
+hazy videos, each approximately three minutes in duration, were captured during the winter month of December,
+when natural haze levels were prominent, whereas the corresponding clear videos were recorded in May, under clear
+atmospheric conditions. Both hazy and clean videos were processed into sequential image frames at a uniform sampling
+rate of one frame per second. At present, the dataset comprises approximately 9000+ hazy and 4,000 clear images,
+with each frame having a spatial resolution of 720×1280 pixels. The images span a broad range of real-world traffic
+conditions, including multiple vehicle types such as cars, buses, motorbikes, and e-rickshaws, captured under diverse
+illumination and haze intensities. The THAZE dataset is expected to serve as a valuable benchmark for future research
+in fields such as autonomous driving, traffic surveillance, and visibility enhancement. Images are available on request from  
+
+
+https://drive.google.com/drive/folders/1-dmO59uuVjJ9jP7B0S1KpPhfa-7isQ75?usp=drive_link
